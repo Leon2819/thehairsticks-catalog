@@ -1,0 +1,37 @@
+# The Hair Sticks
+
+## About
+
+- [About us](https://thehairsticks.com/pages/about-us)
+
+## Collections
+
+- [African Hair Sticks](https://thehairsticks.com/collections/african-hair-sticks)
+- [Bone Hair Sticks](https://thehairsticks.com/collections/bone-hair-sticks)
+- [Chinese Hair Sticks](https://thehairsticks.com/collections/chinese-hair-sticks)
+- [Crystal Hair Sticks](https://thehairsticks.com/collections/crystal-hair-sticks)
+- [Gold Hair Sticks](https://thehairsticks.com/collections/gold-hair-sticks)
+- [Hair Forks](https://thehairsticks.com/collections/hair-forks)
+- [Hair Sticks For Men](https://thehairsticks.com/collections/hair-sticks-for-men)
+- [Hair Sticks For Women](https://thehairsticks.com/collections/hair-sticks-for-women)
+- [Jade Hair Sticks](https://thehairsticks.com/collections/jade-hair-sticks)
+- [Japanese Hair Sticks](https://thehairsticks.com/collections/japanese-hair-sticks)
+- [Korean Hair Sticks](https://thehairsticks.com/collections/korean-hair-sticks)
+- [Metal Hair Sticks](https://thehairsticks.com/collections/metal-hair-sticks)
+- [Resin Hair Sticks](https://thehairsticks.com/collections/resin-hair-sticks)
+- [Short Hair Stick](https://thehairsticks.com/collections/short-hair-stick)
+- [Silver Hair Sticks](https://thehairsticks.com/collections/silver-hair-sticks)
+- [Traditional Hair Sticks](https://thehairsticks.com/collections/traditional-hair-sticks)
+- [Trendy Hair Sticks](https://thehairsticks.com/collections/trendy-hair-sticks)
+- [Wooden Hair Sticks](https://thehairsticks.com/collections/wooden-hair-sticks)
+
+## Tutorials
+
+- [How to do a high bun?](https://thehairsticks.com/blogs/tutorials/how-to-do-a-high-bun)
+- [How to do a messy bun?](https://thehairsticks.com/blogs/tutorials/how-to-do-a-messy-bun)
+- [How to do a Ponytail hairstyle? (with Video)](https://thehairsticks.com/blogs/tutorials/how-to-do-a-ponytail-hairstyle-with-video)
+- [How to make a half up half down hairstyle?](https://thehairsticks.com/blogs/tutorials/how-to-make-a-half-up-half-down-hairstyle)
+
+## FAQ
+
+- [Questions by source](faq.md)
